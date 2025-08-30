@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+body {
+    background-image: url("https://apod.nasa.gov/apod/image/2508/DarkVeil_v2p1024.jpeg");
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    font-size: 20px;
+    color: #f0f2f5;
+    letter-spacing: 2px;
+    font-weight: bolder;
+    text-align: center;
+
+}
+
+.main {
+    width: 100%;
+    min-height: 90vh;
+    font-size: 20px;
+    color: #f0f2f5;
+    letter-spacing: 2px;
+    font-weight: bolder;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container hr {
+    border: 0.8px solid #f4f4f4;
+    opacity: 50%;
+    margin-top: 2.5px;
+    margin-bottom: 5px;
+}
+
+.button {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.button button {
+    width: 5%;
+    height: 75px;
+    outline: none;
+    font-size: 30px;
+    background: #222;
+    opacity: 30%;
+    border: none;
+    border: 1px solid #ffffff;
+    transition-duration: 0.3s;
+    cursor: pointer;
+    border-radius: 50%;
+    margin: 20px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.button button:hover {
+    scale: 1.05;
+}
+
+.description {
+    position: absolute;
+    bottom: 0px;
+}
+
+.description button {
+    width: 200px;
+    height: 30px;
+    background: #222;
+    outline: none;
+    border: .5px solid #fff;
+    color: white;
+    border-radius: 10px 10px 0px 0px;
+    opacity: 50%;
+    transition-duration: 0.3s;
+}
+
+.description button:hover {
+    scale: 1.05;
+}
+
+.show_description {
+    display: none;
+    padding: 20px;
+    width: 70%;
+    height: auto;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    border: 0.5px solid #d0d0d0;
+    font-size: 16px;
+}
+
+body button:hover {
+    scale: 1.05;
+}
+
+#close_btn {
+    position: absolute;
+    bottom: 0px;
+    width: 200px;
+    height: 30px;
+    background: #222;
+    outline: none;
+    border: .5px solid #fff;
+    color: white;
+    border-radius: 10px 10px 0px 0px;
+    opacity: 50%;
+    transition-duration: 0.3s;
+}
